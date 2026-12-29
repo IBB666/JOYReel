@@ -79,10 +79,12 @@
 ## 📥 下载使用（免费）
 
 1. 前往 [Releases 页面](https://github.com/IBB666/JOYReel/releases/latest) 下载 `JOYReel-vX.X.X-win64.zip`
-2. 解压到任意目录（建议路径不含中文或特殊字符）
-3. 双击运行 `JOYReel.exe`
+2. **免安装**：解压到任意目录，双击 `JOYReel.exe` 即可使用
+3. 注册登录后，跟随新手引导开始创作
 
-> 适合 Windows 10 / 11 64 位系统。首次启动如被杀毒软件或 SmartScreen 拦截，请选择"仍要运行"，或从本仓库 Releases 重新下载以确保来源可信。
+> **配置说明**：使用内置 API 创作时，普通办公电脑即可流畅运行，无需高配硬件；仅当连接本地 ComfyUI 进行图片/视频生成时，才需要独立显卡环境。
+>
+> 当前版本支持 **Windows 10 / 11 64 位**。首次启动如被杀毒软件或 SmartScreen 拦截，请选择"仍要运行"，或从本仓库 Releases 重新下载以确保来源可信。
 
 ## 💬 官方渠道
 
