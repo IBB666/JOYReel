@@ -2,13 +2,16 @@
 
 **乐造JOYReel** 是一款面向创作者的智能创作系统。本项目为闭源软件，本仓库**不包含任何源代码**，仅用于发布官方安装包（Releases），供用户免费下载使用。
 
+- 官网：<https://joyreelagent.cn/>
+- 官方 QQ 群：**1059487939**
+
 ## 免费下载
 
 前往 [Releases 页面](https://github.com/IBB666/JOYReel/releases) 下载最新版本安装包。
 
 ## 安装与运行（Windows）
 
-1. 下载 `JOYReel-v1.0.0-win64.zip`
+1. 下载最新版 `JOYReel-vX.X.X-win64.zip`
 2. 解压到任意目录（建议路径不含中文或特殊字符）
 3. 双击运行 `JOYReel.exe`
 
