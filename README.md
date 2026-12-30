@@ -6,7 +6,7 @@
 
 **从一句话到成片 —— AI 副驾驶「小荞」陪你走完创作全程**
 
-[官方网站](https://joyreelagent.cn/) · [免费下载](https://github.com/IBB666/JOYReel/releases/latest) · QQ 官方群：**1059487939**
+[官方网站](https://joyreelagent.cn/) · [免费下载](https://github.com/IBB666888/JOYReel/releases/latest) · QQ 官方群：**1059487939**
 
 `Windows 10 / 11 64 位` `免费使用` `全流程 AI 创作`
 
@@ -78,7 +78,7 @@
 
 ## 📥 下载使用（免费）
 
-1. 前往 [Releases 页面](https://github.com/IBB666/JOYReel/releases/latest) 下载 `JOYReel-vX.X.X-win64.zip`
+1. 前往 [Releases 页面](https://github.com/IBB666888/JOYReel/releases/latest) 下载 `JOYReel-vX.X.X-win64.zip`
 2. **免安装**：解压到任意目录，双击 `JOYReel.exe` 即可使用
 3. 注册登录后，跟随新手引导开始创作
 
@@ -92,7 +92,7 @@
 
 - 🌐 官网：<https://joyreelagent.cn/>
 - 👥 QQ 官方群：**1059487939**（使用帮助 · 版本动态 · 创作交流）
-- 📦 版本发布：[Releases](https://github.com/IBB666/JOYReel/releases)
+- 📦 版本发布：[Releases](https://github.com/IBB666888/JOYReel/releases)
 
 ## 版权声明
 
